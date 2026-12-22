@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact Captain Gil | 786-277-5559 | Florida Keys Boat Trips</title>
-<meta name="description" content="Contact Master Captain Alberto Gil to plan a private sandbar, snorkeling, sunset, or private boat trip, or vessel relocation. Call 786-277-5559, hours 09:00 am - 05:00 pm.">
+<meta name="description" content="Contact Master Captain Alberto Gil to plan a private fishing charter, sandbar, snorkeling, sunset, or private boat trip, or vessel relocation. Call 786-277-5559, hours 09:00 am - 05:00 pm.">
 <link rel="canonical" href="https://captaingil.com/contact.html">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Captain Gil">
 <meta property="og:url" content="https://captaingil.com/contact.html">
 <meta property="og:title" content="Contact Captain Gil | 786-277-5559 | Florida Keys Boat Trips">
-<meta property="og:description" content="Contact Master Captain Alberto Gil to plan a private sandbar, snorkeling, sunset, or private boat trip, or vessel relocation. Call 786-277-5559, hours 09:00 am - 05:00 pm.">
+<meta property="og:description" content="Contact Master Captain Alberto Gil to plan a private fishing charter, sandbar, snorkeling, sunset, or private boat trip, or vessel relocation. Call 786-277-5559, hours 09:00 am - 05:00 pm.">
 <meta property="og:image" content="https://captaingil.com/assets/img/og-captain-gil.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Contact Captain Gil | 786-277-5559 | Florida Keys Boat Trips">
-<meta name="twitter:description" content="Contact Master Captain Alberto Gil to plan a private sandbar, snorkeling, sunset, or private boat trip, or vessel relocation. Call 786-277-5559, hours 09:00 am - 05:00 pm.">
+<meta name="twitter:description" content="Contact Master Captain Alberto Gil to plan a private fishing charter, sandbar, snorkeling, sunset, or private boat trip, or vessel relocation. Call 786-277-5559, hours 09:00 am - 05:00 pm.">
 <meta name="twitter:image" content="https://captaingil.com/assets/img/og-captain-gil.jpg">
 <meta name="theme-color" content="#08263d">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -32,7 +32,7 @@
   "@type": "LocalBusiness",
   "name": "Captain Gil",
   "alternateName": "Captaingil",
-  "description": "Licensed Master Captain offering sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys.",
+  "description": "Licensed Master Captain offering fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys, plus offshore charter trips at Pacific Fins Resort, Guatemala.",
   "url": "https://captaingil.com/",
   "telephone": "+1-786-277-5559",
   "image": "https://captaingil.com/assets/img/og-captain-gil.jpg",
@@ -60,6 +60,7 @@
         <li><a href="index.html">Home</a></li>
         <li class="has-sub"><a href="trips/index.html">Trips &amp; Services</a>
           <ul class="submenu">
+        <li><a href="trips/fishing-charters.html">Fishing Charters</a></li>
         <li><a href="trips/sandbar-trips.html">Sandbar Trips</a></li>
         <li><a href="trips/snorkeling.html">Snorkeling</a></li>
         <li><a href="trips/sunset-trips.html">Sunset Trips</a></li>
@@ -111,6 +112,7 @@
         <fieldset class="byd-group">
           <legend><span class="byd-num">1</span> What kind of day?</legend>
           <div class="chips" data-byd="trip">
+            <label class="chip"><input type="radio" name="trip" value="Fishing Charter"><span>Fishing Charter</span></label>
             <label class="chip"><input type="radio" name="trip" value="Sandbar Trip"><span>Sandbar Trip</span></label>
             <label class="chip"><input type="radio" name="trip" value="Snorkeling"><span>Snorkeling</span></label>
             <label class="chip"><input type="radio" name="trip" value="Sunset Trip"><span>Sunset Trip</span></label>
@@ -120,15 +122,22 @@
           </div>
         </fieldset>
         <fieldset class="byd-group">
-          <legend><span class="byd-num">2</span> Vessel preference</legend>
-          <div class="chips" data-byd="vessel">
-            <label class="chip"><input type="radio" name="vessel" value="26.6&prime; Sailfish"><span>26.6&prime; Sailfish</span></label>
-            <label class="chip"><input type="radio" name="vessel" value="Interested in upcoming 44&prime; Contender (preview, arriving soon)"><span>Interested in upcoming 44&prime; Contender</span></label>
-            <label class="chip"><input type="radio" name="vessel" value="No preference"><span>No preference</span></label>
+          <legend><span class="byd-num">2</span> Destination</legend>
+          <div class="chips" data-byd="destination">
+            <label class="chip"><input type="radio" name="destination" value="Key Largo, Florida Keys"><span>Key Largo, Florida Keys</span></label>
+            <label class="chip"><input type="radio" name="destination" value="Guatemala (Pacific Fins Resort)"><span>Guatemala &middot; Pacific Fins Resort</span></label>
           </div>
         </fieldset>
         <fieldset class="byd-group">
-          <legend><span class="byd-num">3</span> Your group and date</legend>
+          <legend><span class="byd-num">3</span> Boat preference</legend>
+          <div class="chips" data-byd="vessel">
+            <label class="chip"><input type="radio" name="vessel" value="26.6&prime; Sailfish"><span>26.6&prime; Sailfish</span></label>
+            <label class="chip"><input type="radio" name="vessel" value="2024 44&prime; Contender"><span>2024 44&prime; Contender</span></label>
+            <label class="chip"><input type="radio" name="vessel" value="Captain&rsquo;s Recommendation / Additional Vessel"><span>Captain&rsquo;s Recommendation / Additional Vessel</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="byd-group">
+          <legend><span class="byd-num">4</span> Your group and date</legend>
           <div class="field-row">
             <div class="field"><label for="byd-guests">Group size</label>
               <select id="byd-guests" name="guests">
@@ -170,11 +179,12 @@
           <img src="assets/img/logo-captain-gil.jpg" alt="" width="64" height="64">
           <strong>Captain Gil</strong>
         </div>
-        <p>Licensed Master Captain. Sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys.</p>
+        <p>Licensed Master Captain. Fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys. Private charters aboard the 26.6-foot Sailfish or the 2024 44-foot Contender; additional vessels may be available upon request.</p>
       </div>
       <div>
         <h4>Trips &amp; Services</h4>
         <ul>
+        <li><a href="trips/fishing-charters.html">Fishing Charters</a></li>
         <li><a href="trips/sandbar-trips.html">Sandbar Trips</a></li>
         <li><a href="trips/snorkeling.html">Snorkeling</a></li>
         <li><a href="trips/sunset-trips.html">Sunset Trips</a></li>

@@ -15,8 +15,9 @@ Open `index.html` in a browser (double-click works), or serve the folder locally
 
 | File | What it covers |
 |---|---|
-| `index.html` | Home: hero with the boat photo from the live site, trust strip, the five trips and services as cards, About teaser, the boat, a three-step "how booking works", gallery preview, tournament highlight, FAQ preview, call-to-action band |
-| `trips/index.html` | Trips & Services overview with all five offerings |
+| `index.html` | Home: hero with the boat photo from the live site, trust strip, the six trips and services as cards, About teaser, the boat, a three-step "how booking works", gallery preview, tournament highlight, FAQ preview, call-to-action band |
+| `trips/index.html` | Trips & Services overview with all six offerings |
+| `trips/fishing-charters.html` | Fishing charters (Albert's real offshore fishing photos), with the Guatemala / Pacific Fins Resort offshore charter section |
 | `trips/sandbar-trips.html` | Sandbar trips (real sandbar photo) |
 | `trips/snorkeling.html` | Snorkeling (royalty-free stock photo of a snorkeler in clear turquoise water) |
 | `trips/sunset-trips.html` | Sunset trips (real sunset photo) |
@@ -127,7 +128,7 @@ As of December 22, 2026 the yellow placeholder boxes are gone from the pages. Th
 
 The state before this expansion is backed up in `../site-v2-pre-expansion/`; the original draft is in `../site-v1-backup/`. Nothing was pushed to GitHub or published.
 
-- **Albert's photos and video.** High-resolution photos from Albert were added to the home, trips, sandbar, sunset, tournaments, about, and gallery pages, plus a muted looping sandbar video hero on `trips/sandbar-trips.html`. The fleet sections show the 26.6-foot Sailfish and the upcoming 2024 44-foot Contender (preview renderings, labeled as such).
+- **Albert's photos and video.** High-resolution photos from Albert were added to the home, trips, sandbar, sunset, tournaments, about, and gallery pages, plus a muted looping sandbar video hero on `trips/sandbar-trips.html`. The fleet sections show the 26.6-foot Sailfish and the 2024 44-foot Contender, both available now (the Contender images are preview renderings, labeled as such).
 - **About page.** The cropped photo of Captain Albert Gil with Guy Harvey (`assets/img/about-albert-guy-harvey.jpg`) sits in the left side of the top bio section, with the caption "Captain Albert Gil with marine wildlife artist Guy Harvey."
 - **Stock photos replacing the generated atmosphere images.** Both are CC0 (public domain dedication) photos originally posted on Unsplash and hosted on Wikimedia Commons. They are not photos of Captain Gil, his boats, or his trips, and they are not labeled as such on the pages.
 
@@ -139,8 +140,18 @@ The state before this expansion is backed up in `../site-v2-pre-expansion/`; the
   Note: the relocation photo is an aerial view of a small motorboat over clear water beside a reef, not a sportfisher under way. Swap in one of Albert's own running shots if he has one.
 
 - **Placeholders removed.** Every yellow placeholder box was replaced with neutral wording such as "Custom private pricing - call for rates", "Flexible private duration", and "Key Largo departure - exact marina slip shared upon booking". No prices, capacities, addresses, or emails were invented. The open questions are listed in `ALBERT_CHECKLIST.md`.
-- **Build Your Day.** `contact.html` now has an inquiry builder: trip type, vessel preference (26.6-foot Sailfish or Upcoming 2024 44-foot Contender), group size, date, optional name and notes. It builds a trip summary with "Text Captain Gil" (opens a text to 786-277-5559 with the summary filled in), "Call 786-277-5559", and "Copy Inquiry". The "form not connected" draft notice was removed. The homepage and other call-to-action buttons now say "Build Your Day" and link to the contact page.
+- **Build Your Day.** `contact.html` now has an inquiry builder: trip type, destination, and boat preference (26.6-foot Sailfish, 2024 44-foot Contender, or Captain's Recommendation / Additional Vessel), group size, date, optional name and notes. It builds a trip summary with "Text Captain Gil" (opens a text to 786-277-5559 with the summary filled in), "Call 786-277-5559", and "Copy Inquiry". The "form not connected" draft notice was removed. The homepage and other call-to-action buttons now say "Build Your Day" and link to the contact page.
 - **Share image.** `assets/img/og-captain-gil.jpg` (1200x630) was rebuilt from the Sailfish photo with the logo, name, Key Largo, and phone number.
 - **Dividers.** Subtle gold compass-rose hairline dividers were added between major sections (18 in total).
 - **Small fix.** On `tournaments.html`, the "From the fishing days" photo row ran about 9 px past the right edge on desktop. It now fits.
 - **Build scripts.** `build.py` and the `_*`.py files are the original generator and were not updated. Running them would overwrite these edits.
+
+## v4 (December 22, 2026)
+
+Built from Daniel's December 22 review notes.
+
+- **Fishing Charters.** New page `trips/fishing-charters.html` using Albert's real offshore fishing photos. Fishing Charters is in the homepage and Trips & Services grids (six cards, 3x2 on desktop), in every navigation dropdown and footer, in the Build Your Day trip choices (`contact.html?trip=fishing` pre-selects it), in the FAQ, and in the sitemap.
+- **2024 44-foot Contender available now.** All wording that described the Contender as not yet available was removed. The Contender is presented as available now; its images are still labeled as preview renderings. No Contender engines, capacity, or prices are stated.
+- **Multiple boats site-wide.** The homepage no longer repeats the Sailfish in the hero and just below it. The homepage and About fleet sections show the 26.6-foot Sailfish and the 2024 44-foot Contender side by side. Trip detail boxes, the FAQ, and every footer note that guests can choose either boat, and that additional vessels may be available upon request.
+- **Guatemala.** Offshore charter trips at Pacific Fins Resort, Guatemala, are featured on the Fishing Charters page, Trips & Services, and Tournaments, with a callout on the homepage and an updated FAQ answer. Build Your Day has a Destination choice (Key Largo or Guatemala / Pacific Fins Resort; `contact.html?trip=guatemala` pre-selects it).
+- **Build Your Day.** Now: 1 trip, 2 destination, 3 boat preference, 4 group and date. The summary, text message, and copy output include destination and boat preference.

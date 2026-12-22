@@ -64,6 +64,7 @@
     var decode = function (html) { var t = document.createElement('textarea'); t.innerHTML = html; return t.value; };
     var buildSummary = function () {
       var trip = byd.querySelector('input[name="trip"]:checked');
+      var destination = byd.querySelector('input[name="destination"]:checked');
       var vessel = byd.querySelector('input[name="vessel"]:checked');
       var guests = byd.querySelector('#byd-guests');
       var date = byd.querySelector('#byd-date');
@@ -71,7 +72,8 @@
       var notes = byd.querySelector('#byd-notes').value.trim();
       var lines = ['Hi Captain Gil!' + (name ? ' This is ' + name + '.' : '') + " I'd like to plan a day on the water."];
       if (trip) lines.push('Trip: ' + decode(trip.value));
-      if (vessel) lines.push('Vessel: ' + decode(vessel.value));
+      if (destination) lines.push('Destination: ' + decode(destination.value));
+      if (vessel) lines.push('Boat preference: ' + decode(vessel.value));
       if (guests.value) lines.push('Group size: ' + decode(guests.options[guests.selectedIndex].innerHTML));
       if (date.value) {
         var p = date.value.split('-');
@@ -87,18 +89,23 @@
       textLink.setAttribute('href', 'sms:+17862775559?&body=' + encodeURIComponent(text));
     };
     // Pre-select the trip passed in the URL, e.g. contact.html?trip=sandbar
-    var tripMap = { sandbar: 'Sandbar Trip', snorkeling: 'Snorkeling', sunset: 'Sunset Trip', private: 'Private Trip', relocation: 'Vessel Relocation & Transportation' };
+    var tripMap = { fishing: 'Fishing Charter', guatemala: 'Fishing Charter', sandbar: 'Sandbar Trip', snorkeling: 'Snorkeling', sunset: 'Sunset Trip', private: 'Private Trip', relocation: 'Vessel Relocation & Transportation' };
     var wanted = null;
     try { wanted = new URLSearchParams(window.location.search).get('trip'); } catch (e) { wanted = null; }
     if (wanted) {
       wanted = wanted.toLowerCase().trim();
-      var aliases = { 'sandbar-trips': 'sandbar', 'sunset-trips': 'sunset', 'private-trips': 'private', 'vessel-relocation': 'relocation', 'relocation-transportation': 'relocation' };
+      var aliases = { 'fishing-charters': 'fishing', 'fishing-charter': 'fishing', 'sandbar-trips': 'sandbar', 'sunset-trips': 'sunset', 'private-trips': 'private', 'vessel-relocation': 'relocation', 'relocation-transportation': 'relocation' };
       wanted = aliases[wanted] || wanted;
       if (tripMap[wanted]) {
         byd.querySelectorAll('input[name="trip"]').forEach(function (r) {
           if (r.value === tripMap[wanted]) r.checked = true;
         });
       }
+    }
+    if (wanted === 'guatemala') {
+      byd.querySelectorAll('input[name="destination"]').forEach(function (r) {
+        if (decode(r.value).indexOf('Guatemala') === 0) r.checked = true;
+      });
     }
     byd.addEventListener('input', refresh);
     byd.addEventListener('change', refresh);
