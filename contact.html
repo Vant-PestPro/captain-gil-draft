@@ -85,55 +85,77 @@
   <img class="hero-bg" src="assets/img/open-water-horizon.jpg" alt="Open water stretching to a distant shoreline under a blue sky" width="1800" height="1200" fetchpriority="high" style="object-position:center 55%">
   <div class="container hero-inner">
     <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
-    <span class="eyebrow light">Contact</span>
-    <h1>Contact Us</h1>
+    <span class="eyebrow light">Contact &amp; trip inquiry</span>
+    <h1>Build Your Day</h1>
     <p class="sub">Better yet, see us in person! We love our customers, so feel free to drop us a line.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section chart-bg">
   <div class="container contact-grid">
     <div class="info-card">
       <span class="eyebrow light">Get in touch</span>
       <h2>Master Captain Alberto Gil</h2>
       <ul class="info-list">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Phone</small><a href="tel:+17862775559">786-277-5559</a></span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><small>Hours</small>09:00 am – 05:00 pm<br><span class="ph">[Placeholder: days of the week]</span></span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Location</small>Key Largo, Florida<br><span class="ph">[Placeholder: street address / marina, if Captain Gil wants it shown]</span></span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><small>Email</small><span class="ph">[Placeholder: email address]</span></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><small>Hours</small>09:00 am – 05:00 pm</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Location</small>Key Largo, Florida<br>Exact marina slip shared upon booking</span></li>
       </ul>
       <div style="margin-top:1.8rem"><a class="btn btn-primary" href="tel:+17862775559"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call Now</a></div>
     </div>
-    <div class="form-card">
-      <h2 style="font-size:1.8rem">Drop us a line!</h2>
-      <p class="muted">Tell Captain Gil what you have in mind and he&rsquo;ll get back to you.</p>
-      <form id="inquiry-form" novalidate>
-        <div class="field-row">
-          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"></div>
-          <div class="field"><label for="email">Email*</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-        </div>
-        <div class="field-row">
-          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-          <div class="field"><label for="trip">Trip</label>
-            <select id="trip" name="trip">
-              <option value="">Choose a trip</option>
-              <option>Sandbar Trip</option>
-              <option>Snorkeling</option>
-              <option>Sunset Trip</option>
-              <option>Private Trip</option>
-              <option>Vessel Relocation &amp; Transportation</option>
-              <option>Not sure yet</option>
-            </select>
+    <div class="form-card byd" id="build-your-day">
+      <span class="eyebrow">Trip inquiry</span>
+      <h2 style="font-size:1.9rem">Build Your Day</h2>
+      <p class="muted">Choose what you have in mind and we&rsquo;ll put together a trip summary. Send it to Captain Gil with one tap, or call to talk it through.</p>
+      <form id="byd-form" novalidate>
+        <fieldset class="byd-group">
+          <legend><span class="byd-num">1</span> What kind of day?</legend>
+          <div class="chips" data-byd="trip">
+            <label class="chip"><input type="radio" name="trip" value="Sandbar Trip"><span>Sandbar Trip</span></label>
+            <label class="chip"><input type="radio" name="trip" value="Snorkeling"><span>Snorkeling</span></label>
+            <label class="chip"><input type="radio" name="trip" value="Sunset Trip"><span>Sunset Trip</span></label>
+            <label class="chip"><input type="radio" name="trip" value="Private Trip"><span>Private Trip</span></label>
+            <label class="chip"><input type="radio" name="trip" value="Vessel Relocation &amp; Transportation"><span>Vessel Relocation</span></label>
+            <label class="chip"><input type="radio" name="trip" value="Not sure yet"><span>Not sure yet</span></label>
           </div>
+        </fieldset>
+        <fieldset class="byd-group">
+          <legend><span class="byd-num">2</span> Vessel preference</legend>
+          <div class="chips" data-byd="vessel">
+            <label class="chip"><input type="radio" name="vessel" value="26.6&prime; Sailfish"><span>26.6&prime; Sailfish</span></label>
+            <label class="chip"><input type="radio" name="vessel" value="Interested in upcoming 44&prime; Contender (preview, arriving soon)"><span>Interested in upcoming 44&prime; Contender</span></label>
+            <label class="chip"><input type="radio" name="vessel" value="No preference"><span>No preference</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="byd-group">
+          <legend><span class="byd-num">3</span> Your group and date</legend>
+          <div class="field-row">
+            <div class="field"><label for="byd-guests">Group size</label>
+              <select id="byd-guests" name="guests">
+                <option value="">Select group size</option>
+                <option>1&ndash;2 guests</option>
+                <option>3&ndash;4 guests</option>
+                <option>5&ndash;6 guests</option>
+                <option>7 or more guests</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field"><label for="byd-date">Preferred date</label><input id="byd-date" name="date" type="date"></div>
+          </div>
+          <div class="field"><label for="byd-name">Your name <span class="muted" style="font-weight:400">(optional)</span></label><input id="byd-name" name="name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="byd-notes">Notes <span class="muted" style="font-weight:400">(optional)</span></label><textarea id="byd-notes" name="notes" rows="3" placeholder="Anything Captain Gil should know, like a celebration or special requests"></textarea></div>
+        </fieldset>
+        <div class="byd-summary" aria-live="polite">
+          <small>Your trip summary</small>
+          <p id="byd-summary-text">Hi Captain Gil! I&rsquo;d like to plan a day on the water.</p>
         </div>
-        <div class="field-row">
-          <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
-          <div class="field"><label for="guests">Number of guests</label><input id="guests" name="guests" type="number" min="1" inputmode="numeric"></div>
+        <div class="byd-actions">
+          <a class="btn btn-primary" id="byd-text" href="sms:+17862775559?&amp;body=Hi%20Captain%20Gil!%20I%27d%20like%20to%20plan%20a%20day%20on%20the%20water."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg> Text Captain Gil</a>
+          <a class="btn btn-teal" href="tel:+17862775559"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call 786-277-5559</a>
+          <button class="btn btn-outline-dark" type="button" id="byd-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy Inquiry</button>
         </div>
-        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4"></textarea></div>
-        <button class="btn btn-teal" type="submit">Send Request</button>
-        <p class="muted" style="font-size:.85rem;margin:.9rem 0 0"><span class="ph">Draft form</span> Not connected yet. <span class="ph">[Placeholder: choose where form requests are delivered, for example a form service or Captain Gil&rsquo;s email.]</span></p>
-        <div class="form-status" id="form-status" role="status" tabindex="-1" hidden>Thanks! This draft form isn&rsquo;t connected yet, so nothing was sent. Please call Captain Gil at <a href="tel:+17862775559">786-277-5559</a>.</div>
+        <p class="byd-hint muted">On a phone, &ldquo;Text Captain Gil&rdquo; opens your messages with the summary filled in. On a computer, use &ldquo;Copy Inquiry&rdquo; and paste it into a text or email, or call.</p>
+        <div class="form-status" id="byd-status" role="status" hidden></div>
       </form>
     </div>
   </div>
@@ -186,9 +208,9 @@
     </div>
   </div>
 </footer>
-<div class="callbar" aria-label="Quick contact">
-  <a class="call" href="tel:+17862775559"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call 786-277-5559</a>
-  <a class="book" href="contact.html">Request a Trip</a>
+<div class="callbar">
+  <a class="call" aria-label="Call Captain Gil at 786-277-5559" href="tel:+17862775559"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call</a>
+  <a class="book" href="contact.html">Build / Text</a>
 </div>
 <script src="assets/js/main.js" defer></script>
 </body>

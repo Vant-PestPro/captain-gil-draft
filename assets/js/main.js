@@ -54,16 +54,77 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
   }
 
-  // Contact / inquiry form (DRAFT: not connected to any inbox yet)
-  var form = document.getElementById('inquiry-form');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var status = document.getElementById('form-status');
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-      status.hidden = false;
-      status.focus();
+  // Build Your Day inquiry builder (contact page)
+  var byd = document.getElementById('byd-form');
+  if (byd) {
+    var summaryEl = document.getElementById('byd-summary-text');
+    var textLink = document.getElementById('byd-text');
+    var copyBtn = document.getElementById('byd-copy');
+    var statusEl = document.getElementById('byd-status');
+    var decode = function (html) { var t = document.createElement('textarea'); t.innerHTML = html; return t.value; };
+    var buildSummary = function () {
+      var trip = byd.querySelector('input[name="trip"]:checked');
+      var vessel = byd.querySelector('input[name="vessel"]:checked');
+      var guests = byd.querySelector('#byd-guests');
+      var date = byd.querySelector('#byd-date');
+      var name = byd.querySelector('#byd-name').value.trim();
+      var notes = byd.querySelector('#byd-notes').value.trim();
+      var lines = ['Hi Captain Gil!' + (name ? ' This is ' + name + '.' : '') + " I'd like to plan a day on the water."];
+      if (trip) lines.push('Trip: ' + decode(trip.value));
+      if (vessel) lines.push('Vessel: ' + decode(vessel.value));
+      if (guests.value) lines.push('Group size: ' + decode(guests.options[guests.selectedIndex].innerHTML));
+      if (date.value) {
+        var p = date.value.split('-');
+        var d = new Date(+p[0], +p[1] - 1, +p[2]);
+        lines.push('Preferred date: ' + d.toLocaleDateString('en-US', { weekday: 'short', month: 'long', day: 'numeric', year: 'numeric' }));
+      }
+      if (notes) lines.push('Notes: ' + notes);
+      return lines.join('\n');
+    };
+    var refresh = function () {
+      var text = buildSummary();
+      summaryEl.textContent = text;
+      textLink.setAttribute('href', 'sms:+17862775559?&body=' + encodeURIComponent(text));
+    };
+    // Pre-select the trip passed in the URL, e.g. contact.html?trip=sandbar
+    var tripMap = { sandbar: 'Sandbar Trip', snorkeling: 'Snorkeling', sunset: 'Sunset Trip', private: 'Private Trip', relocation: 'Vessel Relocation & Transportation' };
+    var wanted = null;
+    try { wanted = new URLSearchParams(window.location.search).get('trip'); } catch (e) { wanted = null; }
+    if (wanted) {
+      wanted = wanted.toLowerCase().trim();
+      var aliases = { 'sandbar-trips': 'sandbar', 'sunset-trips': 'sunset', 'private-trips': 'private', 'vessel-relocation': 'relocation', 'relocation-transportation': 'relocation' };
+      wanted = aliases[wanted] || wanted;
+      if (tripMap[wanted]) {
+        byd.querySelectorAll('input[name="trip"]').forEach(function (r) {
+          if (r.value === tripMap[wanted]) r.checked = true;
+        });
+      }
+    }
+    byd.addEventListener('input', refresh);
+    byd.addEventListener('change', refresh);
+    byd.addEventListener('submit', function (e) { e.preventDefault(); });
+    var showStatus = function (msg) { statusEl.textContent = msg; statusEl.hidden = false; };
+    var fallbackCopy = function (text) {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    };
+    copyBtn.addEventListener('click', function () {
+      var text = buildSummary();
+      var done = function () { showStatus('Inquiry copied. Paste it into a text or email to Captain Gil, or call 786-277-5559.'); };
+      var fail = function () {
+        if (fallbackCopy(text)) done();
+        else showStatus('Copying is not available in this browser. Select the summary above and copy it, or call 786-277-5559.');
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fail);
+      else fail();
     });
+    refresh();
   }
 
   // Footer year

@@ -18,15 +18,15 @@ Open `index.html` in a browser (double-click works), or serve the folder locally
 | `index.html` | Home: hero with the boat photo from the live site, trust strip, the five trips and services as cards, About teaser, the boat, a three-step "how booking works", gallery preview, tournament highlight, FAQ preview, call-to-action band |
 | `trips/index.html` | Trips & Services overview with all five offerings |
 | `trips/sandbar-trips.html` | Sandbar trips (real sandbar photo) |
-| `trips/snorkeling.html` | Snorkeling (generated reef atmosphere image, labeled on the page) |
+| `trips/snorkeling.html` | Snorkeling (royalty-free stock photo of a snorkeler in clear turquoise water) |
 | `trips/sunset-trips.html` | Sunset trips (real sunset photo) |
 | `trips/private-trips.html` | Private trips (real photo of guests aboard) |
-| `trips/vessel-relocation.html` | Vessel relocation and transportation (generated open-water atmosphere image, labeled on the page) |
+| `trips/vessel-relocation.html` | Vessel relocation and transportation (royalty-free stock aerial photo of a small motorboat over turquoise water beside a reef) |
 | `about.html` | About Captain Gil, the boat, Pacific Fins Resort (Guatemala), tournament summary |
 | `gallery.html` | 15 photos from the live site, with filter buttons and a click-to-enlarge viewer, plus the Pacific Fins Resort note |
 | `tournaments.html` | The five tournament results exactly as listed on the live site, with their photos |
 | `faq.html` | FAQ. Answers use only what the live site says; unanswered questions are placeholders |
-| `contact.html` | Contact details (Master Captain Alberto Gil, phone, hours) and a trip-request form |
+| `contact.html` | Contact details (Master Captain Alberto Gil, phone, hours) and the "Build Your Day" inquiry builder |
 | `404.html` | Not-found page |
 | `sitemap.xml`, `robots.txt` | Search-engine files, ready for when the site is published |
 | `favicon.ico`, `assets/img/favicon-32.png`, `assets/img/apple-touch-icon.png`, `assets/img/icon-192.png` | Site icons made from the Captain Gil logo |
@@ -86,8 +86,8 @@ The live site has no portrait of Captain Gil (the About section uses the logo), 
 
 | File | Used on | Notes |
 |---|---|---|
-| `assets/img/gen-snorkeling-reef.jpg` | Home and trips overview card, Snorkeling page hero and photo | Underwater reef scene. Labeled "Atmosphere image (generated)" on the Snorkeling page |
-| `assets/img/gen-open-water-wake.jpg` | Home and trips overview card, Vessel Relocation page hero and photo | Open water with a wake, no boat. Labeled on the Vessel Relocation page |
+| `assets/img/gen-snorkeling-reef.jpg` | No longer used (replaced December 22, 2026 by `stock-snorkeling-reef.jpg (NOAA Coral Reef public-domain photo, replacing earlier Bahamas Snorkel photo)`) | Kept in the folder only |
+| `assets/img/gen-open-water-wake.jpg` | No longer used (replaced December 22, 2026 by `stock-open-water-reef-transit.jpg`) | Kept in the folder only |
 | `assets/img/gen-sunset-horizon.jpg` | Sunset Trips page, second photo | Sunset over water, no people or boats |
 | `assets/img/gen-sandbar-aerial.jpg` | Not used yet | Spare aerial sandbar image |
 | `assets/img/gen-water-texture.jpg` | Not used yet | Spare water texture |
@@ -96,7 +96,7 @@ None of the generated images shows a person meant to be Captain Gil or a boat me
 
 ## Placeholders Daniel or Albert still need to fill
 
-Marked on the site with a yellow dashed "Placeholder" label.
+As of December 22, 2026 the yellow placeholder boxes are gone from the pages. The open questions are kept in `ALBERT_CHECKLIST.md`, and the pages use neutral wording until Albert answers. The original v1 list is kept below for reference.
 
 1. Prices for each trip and for vessel relocation.
 2. Trip lengths, and the departure time for sunset trips.
@@ -122,3 +122,25 @@ Marked on the site with a yellow dashed "Placeholder" label.
 - `screenshots/home-desktop-full.png` — homepage, desktop, full length
 - `screenshots/home-phone.png` — homepage, phone 390 px wide
 - `screenshots/home-phone-menu.png` — phone menu open
+
+## Visual upgrade pass and Christmas expansion (December 22, 2026)
+
+The state before this expansion is backed up in `../site-v2-pre-expansion/`; the original draft is in `../site-v1-backup/`. Nothing was pushed to GitHub or published.
+
+- **Albert's photos and video.** High-resolution photos from Albert were added to the home, trips, sandbar, sunset, tournaments, about, and gallery pages, plus a muted looping sandbar video hero on `trips/sandbar-trips.html`. The fleet sections show the 26.6-foot Sailfish and the upcoming 2024 44-foot Contender (preview renderings, labeled as such).
+- **About page.** The cropped photo of Captain Albert Gil with Guy Harvey (`assets/img/about-albert-guy-harvey.jpg`) sits in the left side of the top bio section, with the caption "Captain Albert Gil with marine wildlife artist Guy Harvey."
+- **Stock photos replacing the generated atmosphere images.** Both are CC0 (public domain dedication) photos originally posted on Unsplash and hosted on Wikimedia Commons. They are not photos of Captain Gil, his boats, or his trips, and they are not labeled as such on the pages.
+
+| File | Used on | Source | License |
+|---|---|---|---|
+| `assets/img/stock-snorkeling-reef.jpg (NOAA Coral Reef public-domain photo, replacing earlier Bahamas Snorkel photo)` (1920x1080) | Snorkeling page hero and photo; Snorkeling cards on home, trips overview, and trip pages | "Bahamas Snorkel (Unsplash)" by Jakob Owens, https://commons.wikimedia.org/wiki/File:Bahamas_Snorkel_(Unsplash).jpg | CC0 |
+| `assets/img/stock-open-water-reef-transit.jpg` (1920x1080) | Vessel Relocation page hero and photo; Vessel Relocation cards on home and trips overview | "On a motorboat near a reef (Unsplash)" by Dawid Zawila, https://commons.wikimedia.org/wiki/File:On_a_motorboat_near_a_reef_(Unsplash).jpg | CC0 |
+
+  Note: the relocation photo is an aerial view of a small motorboat over clear water beside a reef, not a sportfisher under way. Swap in one of Albert's own running shots if he has one.
+
+- **Placeholders removed.** Every yellow placeholder box was replaced with neutral wording such as "Custom private pricing - call for rates", "Flexible private duration", and "Key Largo departure - exact marina slip shared upon booking". No prices, capacities, addresses, or emails were invented. The open questions are listed in `ALBERT_CHECKLIST.md`.
+- **Build Your Day.** `contact.html` now has an inquiry builder: trip type, vessel preference (26.6-foot Sailfish or Upcoming 2024 44-foot Contender), group size, date, optional name and notes. It builds a trip summary with "Text Captain Gil" (opens a text to 786-277-5559 with the summary filled in), "Call 786-277-5559", and "Copy Inquiry". The "form not connected" draft notice was removed. The homepage and other call-to-action buttons now say "Build Your Day" and link to the contact page.
+- **Share image.** `assets/img/og-captain-gil.jpg` (1200x630) was rebuilt from the Sailfish photo with the logo, name, Key Largo, and phone number.
+- **Dividers.** Subtle gold compass-rose hairline dividers were added between major sections (18 in total).
+- **Small fix.** On `tournaments.html`, the "From the fishing days" photo row ran about 9 px past the right edge on desktop. It now fits.
+- **Build scripts.** `build.py` and the `_*`.py files are the original generator and were not updated. Running them would overwrite these edits.
