@@ -33,18 +33,44 @@
   "@type": "LocalBusiness",
   "name": "Captain Gil",
   "alternateName": "Captaingil",
-  "description": "Licensed Master Captain offering fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys, plus offshore charter trips at Pacific Fins Resort, Guatemala.",
+  "description": "Licensed Master Captain offering private fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in Key Largo, Florida Keys, plus world-class sport fishing trips at Pacific Fins Resort in Guatemala.",
   "url": "https://captaingil.com/",
   "telephone": "+1-786-277-5559",
+  "email": "gil.albert@gmail.com",
+  "priceRange": "$1,800 - $3,200",
   "image": "https://captaingil.com/assets/img/og-captain-gil.jpg",
   "logo": "https://captaingil.com/assets/img/logo-captain-gil.jpg",
-  "areaServed": "Key Largo, Florida Keys",
+  "sameAs": [
+    "https://www.instagram.com/captainalbertgil/"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "name": "Key Largo Kampground",
+    "streetAddress": "101551 Overseas Highway",
+    "addressLocality": "Key Largo",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Key Largo, Florida Keys",
+    "South Florida",
+    "Bahamas",
+    "Pacific Fins Resort, Guatemala"
+  ],
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
     "opens": "09:00",
     "closes": "17:00"
-  },
-  "_comment": "days of the week for the hours, address, email and reviews are placeholders pending confirmation by Captain Gil; see README."
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -54,18 +80,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Are the trips private?",
+      "name": "How much does a private charter cost and how long are the trips?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our trips are all private and designed just for you, no big crowds, no fixed schedule, just good vibes and a perfect day on the water."
+        "text": "Half-day fishing or boating charters (4 hours) are $1,800 + gratuity, and full-day charters (8 hours) are $3,200 + gratuity. Vessel relocation services are quoted separately based on the vessel, destination, and distance."
       }
     },
     {
       "@type": "Question",
-      "name": "What kinds of trips does Captain Gil offer?",
+      "name": "Where do trips depart from and how many guests can come?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation."
+        "text": "Trips depart 7 days a week (9:00 AM standard departure) from Key Largo Kampground, 101551 Overseas Highway, Key Largo, Florida. All guests meet at the marina (no guest pickup). Private charters accommodate up to 8 guests."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included on board and what should we bring?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Snorkeling equipment, bottled water and soda, onboard coolers with ice, a quality Bluetooth sound system, and sandwiches and chips upon request are provided. Guests should bring their own towels and sunscreen."
       }
     },
     {
@@ -73,23 +107,15 @@
       "name": "What boat will we be on?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can choose between the 26.6-foot Sailfish, powered by twin Yamaha 150s, and the 2024 44-foot Contender. Additional vessels may also be available upon request. Call 786-277-5559 to talk through the right boat for your group."
+        "text": "You can choose between the 26.6-foot Sailfish (powered by twin Yamaha 150s) and the 2024 44-foot Contender. Additional vessels may also be available upon request. Call 786-277-5559 to discuss the right boat for your group."
       }
     },
     {
       "@type": "Question",
-      "name": "Who is the captain?",
+      "name": "How do I book, and what is the deposit and cancellation policy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Captain Gil, a licensed Master Captain with local knowledge and a passion for showing people the best spots in the Keys."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I book a trip?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Call Captain Gil at 786-277-5559 (hours 09:00 am &ndash; 05:00 pm) or use Build Your Day on the contact page to text your trip summary to Captain Gil."
+        "text": "Call or text 786-277-5559, email gil.albert@gmail.com, or use Build Your Day. A 50% deposit secures your reservation with the balance due before departure. Cancel up to 7 days in advance; cancellations less than 7 days ahead receive 25% returned."
       }
     }
   ]
@@ -117,6 +143,7 @@
         <li><a href="trips/vessel-relocation.html">Vessel Relocation &amp; Transportation</a></li>
           </ul>
         </li>
+                <li><a href="guatemala.html">Guatemala</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="tournaments.html">Tournaments</a></li>
@@ -167,7 +194,7 @@
       <div class="card-body">
         <h3>Fishing Charters</h3>
         <p>Head offshore or fish the reef on a private fishing charter with a tournament-winning captain, tailored to your group.</p>
-        <p class="card-price">Price: Custom private pricing &mdash; call for rates</p>
+        <p class="card-price">Half-day (4 hrs) $1,800 &middot; Full-day (8 hrs) $3,200 + gratuity</p>
         <a class="more" href="trips/fishing-charters.html">See details &rarr;</a>
       </div>
     </article>
@@ -175,8 +202,8 @@
       <a class="card-media" href="trips/sandbar-trips.html" tabindex="-1" aria-hidden="true"><img src="assets/img/sandbar-wide-boats.jpg" alt="Wide view of a sunny sandbar with a line of anchored boats in shallow turquoise water under a blue sky" loading="lazy"><span class="tag">Private trip</span></a>
       <div class="card-body">
         <h3>Sandbar Trips</h3>
-        <p>Hang out at the sandbar, splash around, and soak up the sun on a private trip designed just for you.</p>
-        <p class="card-price">Price: Custom private pricing &mdash; call for rates</p>
+        <p>Hang out at Mosquito Bank or Rodriguez Key (weather permitting), splash around, and soak up the sun on a private trip.</p>
+        <p class="card-price">Half-day (4 hrs) $1,800 &middot; Full-day (8 hrs) $3,200 + gratuity</p>
         <a class="more" href="trips/sandbar-trips.html">See details &rarr;</a>
       </div>
     </article>
@@ -184,8 +211,8 @@
       <a class="card-media" href="trips/snorkeling.html" tabindex="-1" aria-hidden="true"><img src="assets/img/stock-snorkeling-reef.jpg" alt="Colorful coral reef with a blue-green parrotfish and tropical fish swimming in clear blue water" loading="lazy"><span class="tag">Private trip</span></a>
       <div class="card-body">
         <h3>Snorkeling</h3>
-        <p>Captain Gil knows where the water&rsquo;s clearest and the fish are friendliest. Snorkel on a private trip built around your group.</p>
-        <p class="card-price">Price: Custom private pricing &mdash; call for rates</p>
+        <p>Snorkel Dry Rocks and the famous Christ of the Abyss statue with snorkel gear, water, soda, and ice included onboard.</p>
+        <p class="card-price">Half-day (4 hrs) $1,800 &middot; Full-day (8 hrs) $3,200 + gratuity</p>
         <a class="more" href="trips/snorkeling.html">See details &rarr;</a>
       </div>
     </article>
@@ -194,7 +221,7 @@
       <div class="card-body">
         <h3>Sunset Trips</h3>
         <p>Chase a sunset on the water. Captain Gil knows where the sunsets hit just right.</p>
-        <p class="card-price">Price: Custom private pricing &mdash; call for rates</p>
+        <p class="card-price">Half-day (4 hrs) $1,800 &middot; Full-day (8 hrs) $3,200 + gratuity</p>
         <a class="more" href="trips/sunset-trips.html">See details &rarr;</a>
       </div>
     </article>
@@ -203,7 +230,7 @@
       <div class="card-body">
         <h3>Private Trips</h3>
         <p>Just cruise around with the music up. No big crowds, no fixed schedule, just good vibes and a perfect day on the water.</p>
-        <p class="card-price">Price: Custom private pricing &mdash; call for rates</p>
+        <p class="card-price">Half-day (4 hrs) $1,800 &middot; Full-day (8 hrs) $3,200 + gratuity</p>
         <a class="more" href="trips/private-trips.html">See details &rarr;</a>
       </div>
     </article>
@@ -212,7 +239,7 @@
       <div class="card-body">
         <h3>Vessel Relocation &amp; Transportation</h3>
         <p>Licensed Master Captain services for vessel relocation and transportation. Call to talk through your move.</p>
-        <p class="card-price">Price: Custom private pricing &mdash; call for rates</p>
+        <p class="card-price">Quoted separately based on vessel, destination, and distance</p>
         <a class="more" href="trips/vessel-relocation.html">See details &rarr;</a>
       </div>
     </article>
@@ -446,28 +473,24 @@
     </div>
     <div class="faq">
     <details open>
-      <summary>Are the trips private?</summary>
-      <p>Yes. Our trips are all private and designed just for you, no big crowds, no fixed schedule, just good vibes and a perfect day on the water.</p>
+      <summary>How much does a private charter cost and how long are the trips?</summary>
+      <p>Half-day fishing or boating charters (4 hours) are <strong>$1,800 + gratuity</strong>, and full-day charters (8 hours) are <strong>$3,200 + gratuity</strong>. Sunset departure times are flexible based on the season and sunset schedule. Vessel relocation is quoted separately based on vessel, destination, and distance.</p>
     </details>
     <details>
-      <summary>What kinds of trips does Captain Gil offer?</summary>
-      <p>Sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation.</p>
+      <summary>Where do trips depart from and how many guests can come?</summary>
+      <p>Trips run <strong>7 days a week</strong> (9:00 AM standard departure) from <strong>Key Largo Kampground, 101551 Overseas Highway, Key Largo, Florida</strong>. All guests meet at the marina (no guest pickup). Private charters host up to <strong>8 guests</strong>.</p>
+    </details>
+    <details>
+      <summary>What&rsquo;s included onboard and what should we bring?</summary>
+      <p>We provide snorkeling equipment, bottled water and soda, onboard coolers with ice, a quality Bluetooth sound system (connect your phone or let Captain Gil play music), and sandwiches and chips upon request. Please bring your own towels and sunscreen.</p>
     </details>
     <details>
       <summary>What boat will we be on?</summary>
-      <p>You can choose between the 26.6-foot Sailfish, powered by twin Yamaha 150s (fast, smooth, and super comfortable, with plenty of room to stretch out, splash around, and soak up the sun), and the 2024 44-foot Contender. Additional vessels may also be available upon request for larger groups or custom charters.</p>
+      <p>You can choose between the 26.6-foot Sailfish (powered by twin Yamaha 150s) and the 2024 44-foot Contender. Additional vessels may also be available upon request for larger groups or custom charters.</p>
     </details>
     <details>
-      <summary>Who is the captain?</summary>
-      <p>Captain Gil, a licensed Master Captain with local knowledge and a passion for showing people the best spots in the Keys.</p>
-    </details>
-    <details>
-      <summary>How do I book a trip?</summary>
-      <p>Call Captain Gil at 786-277-5559 (hours 09:00 am &ndash; 05:00 pm) or use Build Your Day on the contact page to text your trip summary to Captain Gil.</p>
-    </details>
-    <details>
-      <summary>How much does a trip cost?</summary>
-      <p>Every trip is private, so pricing is custom. Call Captain Gil at 786-277-5559 for rates, trip lengths, and what&rsquo;s included.</p>
+      <summary>How do I book, and what is the deposit and cancellation policy?</summary>
+      <p>Call or text <a href="tel:+17862775559">786-277-5559</a>, email <a href="mailto:gil.albert@gmail.com">gil.albert@gmail.com</a>, or use <a href="contact.html">Build Your Day</a>. A <strong>50% deposit</strong> secures your reservation, with the balance due before departure (or pay in full in advance). Cancel up to <strong>7 days</strong> ahead; cancellations less than 7 days in advance receive <strong>25% returned</strong>.</p>
     </details>
     </div>
     <p class="center" style="margin-top:2rem"><a class="btn btn-outline-dark" href="faq.html">More Questions</a></p>
@@ -501,7 +524,7 @@
           <img src="assets/img/logo-captain-gil.jpg" alt="" width="64" height="64">
           <strong>Captain Gil</strong>
         </div>
-        <p>Licensed Master Captain. Fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys. Private charters aboard the 26.6-foot Sailfish or the 2024 44-foot Contender; additional vessels may be available upon request.</p>
+        <p>Licensed Master Captain. Fishing charters, sandbar trips, snorkeling, sunset trips, private trips, and vessel relocation and transportation in the Florida Keys, plus destination fishing at Pacific Fins Resort, Guatemala. Private charters aboard the 26.6-foot Sailfish or the 2024 44-foot Contender; additional vessels may be available upon request.</p>
       </div>
       <div>
         <h4>Trips &amp; Services</h4>
@@ -517,6 +540,7 @@
       <div>
         <h4>Explore</h4>
         <ul>
+          <li><a href="guatemala.html">Guatemala &middot; Pacific Fins</a></li>
           <li><a href="about.html">About Captain Gil</a></li>
           <li><a href="gallery.html">Photo Gallery</a></li>
           <li><a href="tournaments.html">Fishing Tournaments</a></li>
@@ -529,8 +553,10 @@
         <ul>
           <li>Master Captain Alberto Gil</li>
           <li><a href="tel:+17862775559">786-277-5559</a></li>
-          <li>Hours: 09:00 am – 05:00 pm</li>
-          <li>Key Largo, Florida</li>
+          <li><a href="mailto:gil.albert@gmail.com">gil.albert@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/captainalbertgil/" target="_blank" rel="noopener">Instagram: @captainalbertgil</a></li>
+          <li>7 Days a Week &middot; 9:00 AM Standard Departure</li>
+          <li>Key Largo Kampground, 101551 Overseas Hwy, Key Largo, FL</li>
         </ul>
       </div>
     </div>

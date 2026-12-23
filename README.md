@@ -1,7 +1,21 @@
-# Captain Gil website — first complete draft
+# Captain Gil — Website Redesign Draft (v5)
 
-Built by Executive on Sunday, December 20, 2026, for Daniel's review.
-This is a static draft only. Nothing has been published, deployed, pushed to GitHub, or pointed at DNS, and the live captaingil.com has not been changed.
+**Status:** Draft redesign v5 (15 static HTML pages, verified with headless Chrome, images compressed for fast dockside loading). Not yet published to `captaingil.com`.
+
+## What's New in v5 (Dec 22, 2026)
+- **All Dec 21 client answers live across all 15 pages:**
+  - Pricing: Half-day (4 hrs) **$1,800 + gratuity**, Full-day (8 hrs) **$3,200 + gratuity**, Vessel Relocation quoted separately.
+  - Schedule & departure: **7 days a week**, **9:00 AM** standard departure (flexible sunset timing), **Key Largo Kampground, 101551 Overseas Highway, Key Largo, FL** (guests meet at marina, no pickup).
+  - Capacity & inclusions: Up to **8 guests**; snorkel gear, bottled water & soda, onboard coolers with ice, Bluetooth sound system, sandwiches & chips on request (bring towels & sunscreen).
+  - Named destinations: **Mosquito Bank**, **Rodriguez Key**, **Dry Rocks**, **Christ of the Abyss** (9-ft bronze statue, ~25 ft deep); vessel relocation across **South Florida, the Keys, and the Bahamas** (**North Palm Beach to the Bahamas**, **Florida's West Coast to the Keys**).
+  - Policies: **50% deposit** (balance before departure), **7-day** cancellation policy (under 7 days, **25% returned**).
+  - Contact & social: `786-277-5559`, `gil.albert@gmail.com`, Instagram `@captainalbertgil`, plus updated `LocalBusiness` & `FAQPage` JSON-LD.
+- **Dedicated Top-Level Guatemala Tab & Page (`guatemala.html`):** Added Pacific Fins Resort sport fishing in its own top-level navigation item, footer link, and `sitemap.xml` entry.
+- **Dockside Image Optimization:** Compressed all JPGs in `assets/img/` from **10.14 MB** down to **5.25 MB** (**48.2% saved**; largest JPG now **209.6 KB**).
+- **2024 44' Contender live & multi-boat fleet preserved:** Both the 26.6' Sailfish and 2024 44' Contender shown as available now with zero "upcoming / arriving soon" wording anywhere.
+- **Checklist trimmed:** `ALBERT_CHECKLIST.md` now lists only the 5 genuinely open items left before launch.
+
+---
 
 ## How to view it
 
